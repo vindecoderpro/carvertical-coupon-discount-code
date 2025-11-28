@@ -36,9 +36,9 @@ console.log(codes)
 
 ## Available Discount Codes
 
-| Country | Website | Page | Title | Button | Discount Code |
-|---------|---------|------|-------|--------|---------------|
-| International | [vindecoderpro.com](https://vindecoderpro.com/) | [carvertical-coupon-discount-code](https://vindecoderpro.com/carvertical-coupon-discount-code/) | carVertical Coupon, Voucher and Discount Code | carVertical Discount Code | VINDECODERPRO |
+| Country | Website | Page | Title | Button | Discount Code | Percentage |
+|---------|---------|------|-------|--------|---------------|------------|
+| International | [vindecoderpro.com](https://vindecoderpro.com/) | [carvertical-coupon-discount-code](https://vindecoderpro.com/carvertical-coupon-discount-code/) | carVertical Coupon, Voucher and Discount Code | carVertical Discount Code | VINDECODERPRO | 20% |
 
 ## About
 
