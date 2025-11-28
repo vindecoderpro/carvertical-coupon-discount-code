@@ -28,7 +28,8 @@ console.log(codes)
 //     page: 'https://vindecoderpro.com/carvertical-coupon-discount-code/',
 //     title: 'carVertical Coupon, Voucher and Discount Code',
 //     button: 'carVertical Discount Code',
-//     discount_code: 'VINDECODERPRO'
+//     discount_code: 'VINDECODERPRO',
+//     percentage: '20%'
 //   },
 //   ...
 // ]
